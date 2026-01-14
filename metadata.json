@@ -1,0 +1,5 @@
+{
+  "name": "RetroTech Playlist & Subtitle Toolkit",
+  "description": "A hacker-style retro terminal tool for processing playlists and merging subtitle timestamps with song lists.",
+  "requestFramePermissions": []
+}
